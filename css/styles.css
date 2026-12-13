@@ -1,0 +1,84 @@
+        :root {
+            --win-bg: #2b606e;
+            --win-gray: #c0c0c0;
+            --win-dark-gray: #808080;
+            --win-black: #000000;
+            --win-white: #ffffff;
+            --win-navy: #000080;
+            --win-teal: #008080;
+        }
+
+        body {
+            background-color: var(--win-bg);
+            font-family: 'Share Tech Mono', monospace;
+            min-height: 100vh;
+            color: #000;
+            user-select: none;
+            overflow-x: hidden;
+            background-image: radial-gradient(rgba(0, 0, 0, 0.15) 1px, transparent 0);
+            background-size: 6px 6px;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        .win-outset {
+            background: var(--win-gray);
+            box-shadow: 
+                inset 1.5px 1.5px 0px var(--win-white),
+                inset -1.5px -1.5px 0px var(--win-dark-gray),
+                1.5px 1.5px 0px var(--win-black);
+        }
+
+        .win-inset {
+            background: var(--win-white);
+            box-shadow: 
+                inset 1.5px 1.5px 0px var(--win-dark-gray),
+                inset -1.5px -1.5px 0px var(--win-white),
+                inset 3px 3px 0px #404040;
+        }
+
+        .win-button {
+            background: var(--win-gray);
+            box-shadow: 
+                inset 1.5px 1.5px 0px var(--win-white),
+                inset -1.5px -1.5px 0px var(--win-dark-gray),
+                1.5px 1.5px 0px var(--win-black);
+            cursor: pointer;
+            font-family: 'VT323', monospace;
+            touch-action: manipulation;
+        }
+
+        .win-button:active {
+            box-shadow: 
+                inset 1.5px 1.5px 0px var(--win-black),
+                inset -1.5px -1.5px 0px var(--win-white);
+            padding-top: 2px;
+            padding-left: 2px;
+        }
+
+        .win-titlebar {
+            background: linear-gradient(90deg, var(--win-navy), #1084d0);
+            color: var(--win-white);
+        }
+
+        /* Рябь сделана менее заметной и мягче */
+        .scanlines {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            pointer-events: none;
+            z-index: 100;
+            background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.035) 50%);
+            background-size: 100% 6px;
+        }
+
+        #qrcode img {
+            margin: 0 auto;
+            image-rendering: pixelated;
+            max-width: 100%;
+            height: auto;
+        }
+
+        @media (max-width: 640px) {
+            body {
+                font-size: 14px;
+            }
+        }
