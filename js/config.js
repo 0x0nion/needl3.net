@@ -3,7 +3,8 @@
       // =========================================================
       const CONFIG = {
         tgBotUrl: "https://t.me/make_my_shop_bot",
-        githubUrl: "https://github.com/0x0nion/make_my_shop_telegram_bot"
+        githubUrl: "https://github.com/0x0nion/make_my_shop_telegram_bot",
+        abcUrl: "https://needl3.net/abc"
       };
 
       // TRANSLATIONS: Тексты на RU / EN / ES
@@ -32,20 +33,28 @@
           `,
           btnOpenBot: "СМОТРЕТЬ",
           scanQrHint: "СКАНИРУЙ",
-          devTitle: "В разработке",
-          devDesc: `
-            <ul class="space-y-1.5 text-xs sm:text-sm font-mono font-semibold text-gray-700">
+          abcSubtitle: "Трёхкомпонентное питание для кокоса",
+          abcDesc: `
+            <ul class="space-y-1.5 text-xs sm:text-sm font-mono font-semibold text-gray-900">
               <li class="flex items-start gap-2">
-                <span class="text-gray-500 font-bold">▸</span>
-                <span>Новые модули и функции</span>
+                <span class="text-green-800 font-bold">A</span>
+                <span>Старт и крепкий каркас — корни и вегетация</span>
               </li>
               <li class="flex items-start gap-2">
-                <span class="text-gray-500 font-bold">▸</span>
-                <span>Системы автоматизации в разработке</span>
+                <span class="text-green-800 font-bold">B</span>
+                <span>Энергия роста и обмен веществ</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-green-800 font-bold">C</span>
+                <span>Цветение и финальный налив</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-green-800 font-bold">▸</span>
+                <span>Калькулятор замеса и схема питания на сайте</span>
               </li>
             </ul>
           `,
-          devStatus: "[ 0% COMPLETED ]",
+          btnAbc: "СМОТРЕТЬ",
           langLabel: "RU",
           startBtn: "Пуск",
           activeTab: "needl3.net"
@@ -74,20 +83,28 @@
           `,
           btnOpenBot: "VIEW",
           scanQrHint: "SCAN ME",
-          devTitle: "In Development",
-          devDesc: `
-            <ul class="space-y-1.5 text-xs sm:text-sm font-mono font-semibold text-gray-700">
+          abcSubtitle: "3-Part Nutrient System for Coco",
+          abcDesc: `
+            <ul class="space-y-1.5 text-xs sm:text-sm font-mono font-semibold text-gray-900">
               <li class="flex items-start gap-2">
-                <span class="text-gray-500 font-bold">▸</span>
-                <span>New modules & features</span>
+                <span class="text-green-800 font-bold">A</span>
+                <span>Start & strong structure — roots and veg</span>
               </li>
               <li class="flex items-start gap-2">
-                <span class="text-gray-500 font-bold">▸</span>
-                <span>Automation systems under development</span>
+                <span class="text-green-800 font-bold">B</span>
+                <span>Growth energy & metabolism</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-green-800 font-bold">C</span>
+                <span>Bloom & final finish</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-green-800 font-bold">▸</span>
+                <span>Mix calculator & feeding schedule on the site</span>
               </li>
             </ul>
           `,
-          devStatus: "[ 0% COMPLETED ]",
+          btnAbc: "VIEW",
           langLabel: "EN",
           startBtn: "Start",
           activeTab: "needl3.net"
@@ -116,20 +133,28 @@
           `,
           btnOpenBot: "VER",
           scanQrHint: "ESCÁNAME",
-          devTitle: "En Desarrollo",
-          devDesc: `
-            <ul class="space-y-1.5 text-xs sm:text-sm font-mono font-semibold text-gray-700">
+          abcSubtitle: "Sistema de nutrición de 3 partes para coco",
+          abcDesc: `
+            <ul class="space-y-1.5 text-xs sm:text-sm font-mono font-semibold text-gray-900">
               <li class="flex items-start gap-2">
-                <span class="text-gray-500 font-bold">▸</span>
-                <span>Nuevos módulos y funciones</span>
+                <span class="text-green-800 font-bold">A</span>
+                <span>Inicio y estructura fuerte — raíces y vegetación</span>
               </li>
               <li class="flex items-start gap-2">
-                <span class="text-gray-500 font-bold">▸</span>
-                <span>Sistemas de automatización en desarrollo</span>
+                <span class="text-green-800 font-bold">B</span>
+                <span>Energía de crecimiento y metabolismo</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-green-800 font-bold">C</span>
+                <span>Floración y fin de ciclo</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-green-800 font-bold">▸</span>
+                <span>Calculadora de mezcla y esquema de riego en el sitio</span>
               </li>
             </ul>
           `,
-          devStatus: "[ 0% COMPLETED ]",
+          btnAbc: "VER",
           langLabel: "ES",
           startBtn: "Inicio",
           activeTab: "needl3.net"

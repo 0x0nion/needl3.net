@@ -105,12 +105,12 @@
                 </div>
             </div>
 
-            <!-- WINDOW 2: В РАЗРАБОТКЕ -->
+            <!-- WINDOW 2: ABC NUTRIENTS -->
             <div class="win-outset p-1 flex flex-col justify-between h-full shadow-2xl">
                 <div class="win-titlebar px-2 py-1 flex items-center justify-between mb-2">
                     <div class="flex items-center gap-2">
-                        <span class="text-yellow-300 font-mono text-xs">⚙</span>
-                        <span class="font-bold text-sm tracking-wider font-['VT323'] sm:text-base">Module_02.sys</span>
+                        <span class="text-yellow-300 font-mono text-xs">🌿</span>
+                        <span class="font-bold text-sm tracking-wider font-['VT323'] sm:text-base">ABC_Nutrients.exe</span>
                     </div>
                     <div class="flex gap-1">
                         <button class="win-button w-4 h-4 text-[10px] flex items-center justify-center font-bold">_</button>
@@ -121,35 +121,40 @@
 
                 <div class="p-3 flex flex-col justify-between flex-grow">
                     <div>
-                        <!-- Placeholder Graphic -->
-                        <div class="win-inset p-4 text-center mb-4 bg-gray-100 flex flex-col items-center justify-center min-h-[180px]">
-                            <div class="text-4xl sm:text-5xl mb-2 animate-bounce">⏳</div>
-                            <span id="txt-dev-status" class="text-xs font-mono font-bold text-gray-600">
-                                [ 0% COMPLETED ]
+                        <!-- QR Code Container -->
+                        <div class="win-inset p-3 sm:p-4 text-center mb-4 bg-white flex flex-col items-center justify-center min-h-[180px]">
+                            <div id="qrcode-abc" class="p-2 border-2 border-black bg-white inline-block"></div>
+                            <span id="txt-scan-hint-abc" class="text-base sm:text-xl font-bold text-green-800 font-['VT323'] mt-2 tracking-widest">
+                                СКАНИРУЙ
                             </span>
                         </div>
 
-                        <!-- Title Block -->
+                        <!-- Product Title Block -->
                         <div class="border-b-2 border-gray-400 pb-2 mb-3">
-                            <h2 id="txt-dev-title" class="text-xl sm:text-2xl font-bold font-['Press_Start_2P'] tracking-tighter text-gray-700 leading-tight">
-                                В разработке
+                            <h2 class="text-xl sm:text-2xl font-bold font-['Press_Start_2P'] tracking-tighter text-green-800 leading-tight">
+                                ABC
                             </h2>
-                            <p class="text-xs font-bold text-gray-600 mt-2 font-mono">
-                                needl3.net lab
+                            <p id="txt-abc-subtitle" class="text-xs font-bold text-teal-800 mt-2 font-mono">
+                                Трёхкомпонентное питание для кокоса
                             </p>
                         </div>
 
-                        <!-- Description List -->
-                        <div id="txt-dev-desc" class="mb-6">
+                        <!-- Product Description List -->
+                        <div id="txt-abc-desc" class="mb-6">
                             <!-- Populated dynamically via JS -->
                         </div>
                     </div>
 
-                    <!-- Disabled Button -->
+                    <!-- Action Button -->
                     <div class="pt-2 border-t border-gray-300">
-                        <button disabled class="win-button w-full py-3 px-4 text-center text-xs sm:text-sm font-bold text-gray-500 cursor-not-allowed opacity-60">
-                            [ LOCKED / SOON ]
-                        </button>
+                        <a id="abcBtn"
+                           href="/abc"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="win-button w-full py-3 px-4 block text-center font-bold text-base sm:text-lg tracking-widest text-black hover:bg-yellow-100 flex items-center justify-center gap-2">
+                            <span>➔</span>
+                            <span id="txt-btn-abc">СМОТРЕТЬ</span>
+                        </a>
                     </div>
                 </div>
             </div>
