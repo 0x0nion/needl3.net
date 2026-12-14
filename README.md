@@ -1,61 +1,30 @@
 # needl3.net
 
-Лендинг проекта needl3.net в стиле Windows 95 (ретро UI). Статический сайт на GitHub Pages.
+Личная витрина разработчика. Здесь собраны все мои проекты — от Telegram-ботов
+до инструментов для бизнеса. Всё, что появляется на этой площадке, публикуется
+бесплатно и с открытым исходным кодом: бери, используй, развивай.
 
-## Что это
+Сайт намеренно сделан в эстетике Windows 95 — как дань эпохе, когда софт
+начинался с дискеты и «Пуска». Статическая страница на GitHub Pages,
+без серверов и зависимостей. Языки: RU / EN / ES.
 
-Одностраничный сайт-визитка проектов:
-- **Make My Shop** — конструктор магазинов с CRM в Telegram (QR-код + ссылка на бота)
-- **В разработке** — заглушка для будущих модулей
+---
 
-Языки: RU / EN / ES (переключатель в правом верхнем углу).
+A personal showcase of my work. Every project I ship — from Telegram bots
+to business tools — lives here, released for free and open-source:
+take it, use it, build on it.
 
-## Стек
+The site is deliberately styled after Windows 95 — a nod to the era when
+software started on a floppy disk and a Start button. A static page on
+GitHub Pages, no servers, no dependencies. Languages: RU / EN / ES.
 
-- Чистый HTML + CSS + JavaScript, без сборки
-- Tailwind CSS — через CDN
-- QRCode.js — генерация QR-кода
-- Шрифты: VT323, Press Start 2P, Share Tech Mono (Google Fonts)
+---
 
-## Структура проекта
+Una vitrina personal de mis desarrollos. Cada proyecto que publico —
+desde bots de Telegram hasta herramientas para negocios — está aquí,
+libre y con código abierto: úsalo, modifícalo, hazlo crecer.
 
-```
-needl3.net/
-├── index.html      # разметка
-├── css/
-│   └── styles.css  # тема Windows 95
-├── js/
-│   ├── config.js   # ссылки и переводы (данные)
-│   └── main.js     # логика: QR, язык, часы
-├── CNAME           # кастомный домен (needl3.net)
-└── .gitignore
-```
-
-## Деплой
-
-Сайт хостится на **GitHub Pages** (репозиторий `0x0nion/needl3.net`, ветка `main`).
-
-Цикл обновлений:
-
-```bash
-git pull
-# ... правим файлы ...
-git add .
-git commit -m "описание"
-git push
-```
-
-Изменения появляются на needl3.net в течение 1-2 минут.
-
-## Заметки / Roadmap
-
-### Поддомен ABC (запланировано)
-
-Страница удобрения для растений ABC:
-- `abc.needl3.net` — данные по продукту (состав, применение)
-- `abc.needl3.net/schemas` — схема питания
-
-Технические требования:
-- отдельный репозиторий GitHub Pages (1 репозиторий = 1 CNAME)
-- DNS A-записи для `abc.needl3.net`: 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153
-- QR-код на главной странице, ведущий на abc.needl3.net
+El sitio está hecho a propósito con la estética de Windows 95, como
+homenaje a la época en que el software empezaba en un disquete.
+Página estática en GitHub Pages, sin servidores ni dependencias.
+Idiomas: RU / EN / ES.
