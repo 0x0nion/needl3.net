@@ -361,6 +361,7 @@
     window.ABC.i18n = {
         t,
         applyLang,
+        init,
         get lang() { return currentLang; }
     };
 })();
