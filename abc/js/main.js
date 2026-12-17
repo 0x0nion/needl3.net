@@ -13,6 +13,12 @@
 
     const TOAST_DURATION = 3500;
 
+    // ============================================================
+    // Ссылка для кнопок «Заказать» (шапка + футер).
+    // ← ЗАМЕНИ НА СВОЮ ССЫЛКУ: WhatsApp / Telegram / Instagram / Mercado Libre
+    // ============================================================
+    const ORDER_URL = "https://wa.me/0000000000000";
+
     // ---------- Модальное окно заказа ----------
 
     function renderPackOptions() {
@@ -49,8 +55,8 @@
         renderPackOptions();
         document.addEventListener('abc:langchange', renderPackOptions);
 
-        document.querySelector('.js-order-1l').addEventListener('click', () => openOrderModal('1l'));
-        document.querySelector('.js-order').addEventListener('click', () => openOrderModal());
+        document.querySelector('.js-order-1l').addEventListener('click', () => window.open(ORDER_URL, '_blank', 'noopener'));
+        document.querySelector('.js-order').addEventListener('click', () => window.open(ORDER_URL, '_blank', 'noopener'));
         document.querySelector('.js-modal-close').addEventListener('click', closeOrderModal);
         document.getElementById('orderForm').addEventListener('submit', submitOrder);
     }

@@ -832,7 +832,7 @@ tbody tr.row-active {
     color: #CBB9E3;
 }
 
-/* Футер SCAN ME в стиле этикетки */
+/* Футер: баннер с кнопкой заказа */
 footer {
     padding: 36px 0 56px;
 }
@@ -846,39 +846,8 @@ footer {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    justify-content: space-between;
+    justify-content: center;
     gap: 20px;
-}
-
-.scan-left {
-    display: flex;
-    align-items: center;
-    gap: 18px;
-}
-
-.qr-box {
-    width: 78px;
-    height: 78px;
-    background: #FFFFFF;
-    border: 3.5px solid var(--border-black);
-    border-radius: 14px;
-    padding: 6px;
-    flex-shrink: 0;
-}
-
-.scan-title {
-    font-family: 'Rubik Bubbles', sans-serif;
-    font-size: clamp(26px, 4vw, 36px);
-    color: var(--yellow);
-    text-shadow: 0 3px 0 #111111;
-    line-height: 1.05;
-}
-
-.scan-sub {
-    font-size: 13px;
-    font-weight: 700;
-    color: #D7C8EC;
-    margin-top: 4px;
 }
 
 .volume-tag {
